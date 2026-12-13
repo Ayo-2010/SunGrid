@@ -6,6 +6,17 @@ An engineering-led solar company site for Nigerian homes and businesses — syst
 
 **Live:** https://sungrid-gamma.vercel.app
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Sizing calculator
+![Sizing calculator](./assets/screenshots/calculator.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 Solar buying in Nigeria is full of guesswork. A homeowner is quoted a system size without anyone asking what appliances they run, how often the grid fails, or how many peak sun hours the site gets. The result is either an undersized system that disappoints or an oversized one that costs too much.
